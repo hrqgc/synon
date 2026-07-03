@@ -1,0 +1,12 @@
+[project]
+name = "synon"
+version = "1.0.0"
+description = "synonymous app"
+
+[tool.flet]
+product = "synon"
+company = "henriq"
+copyright = "Copyright © 2026"
+
+[tool.flet.windows]
+icon = "assets/icon.ico"
