@@ -12,6 +12,7 @@ from pathlib import Path
 
 base_path = Path(__file__).parent
 load_dotenv(base_path / "assets" / ".env")
+caminho_assets = os.path.abspath("assets")
 
 def main(page: ft.Page):
     page.title = 'synon'
@@ -474,4 +475,4 @@ def main(page: ft.Page):
     )
 
 
-app = flet_fastapi.app(main)
+app = flet_fastapi.app(main, assets_dir=caminho_assets)
